@@ -1,1 +1,10 @@
-body {background-color: aquamarine;}
+
+body {background-color: rgb(165, 239, 242);}
+html, body {
+    margin: 0;
+    padding: 0}
+header {
+    text-align: center;
+    background-color:rgb(165, 239, 242);
+    padding: 20px;
+}
